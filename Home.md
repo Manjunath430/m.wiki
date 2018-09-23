@@ -31,6 +31,7 @@
 
 
 2.2 List the inputs, outputs of the system and represent black box model
+
 |Inputs|Outputs|
 |------|-------|
 |Energy|Mechanical energy,Electrical energy|
