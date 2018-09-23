@@ -31,4 +31,9 @@
 
 
 2.2 List the inputs, outputs of the system and represent black box model
-|Inputs|                                                     Outputs
+|Inputs|Outputs|
+|------|-------|
+|Energy|Mechanical energy,Electrical energy|
+|Data|Wifi,blutooth|
+|Material|Motor,Turbines|
+
