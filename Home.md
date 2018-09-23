@@ -15,7 +15,7 @@
 
 
 
-|## Function 1|
+|****Function 1|
 |-----------|
 |1.Input data|
 |2.Collect the signals from the users|
