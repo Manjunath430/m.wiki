@@ -11,6 +11,8 @@
 
 4.Machine can dispose the all wastes 
 
+![](https://user-images.githubusercontent.com/42773308/45929559-19cee800-bf71-11e8-856c-a90770e282bd.png)
+
 
 
 
