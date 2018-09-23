@@ -22,6 +22,8 @@
 2.|Take the signals from the sensers|
 3.|cut the weeds|
 4.|collect all types of wastes|
+
+
   |Function2|
   |------------|
 1.|First collects signals from users|
