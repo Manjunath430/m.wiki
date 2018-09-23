@@ -17,7 +17,7 @@
 
 
 |Function 1|
-|---------|
+|----------|
 1.|Input data|
 2.|Take the signals from the sensers|
 3.|cut the weeds|
