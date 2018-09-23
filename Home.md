@@ -24,7 +24,9 @@
 |3.Cut the weeds from the lake|
 |4.Collect the wastes from the lake|
 
-
+|Function 2|
+|----------|
+|1.
 
 
 
