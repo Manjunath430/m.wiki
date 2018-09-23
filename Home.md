@@ -18,7 +18,9 @@
 |Function 1|
 |-----------|
 |1.Input data|
-
+|2.Collect the signals from the users|
+|3.Cut the weeds from the lake|
+|4.Collect the wastes from the lake|
 
 
 
